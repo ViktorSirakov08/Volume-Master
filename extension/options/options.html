@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings – Sound Booster</title>
+  <link rel="stylesheet" href="../lib/theme.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Settings</h1>
+    <p id="message" role="status"></p>
+
+    <section>
+      <h2>General</h2>
+      <form id="prefs" novalidate>
+        <label>Maximum volume (%)
+          <input name="maxVolume" type="number" min="100" max="600" step="1" required>
+        </label>
+        <label>Keyboard shortcut step (%)
+          <input name="step" type="number" min="1" max="50" step="1" required>
+        </label>
+        <label class="check"><input name="rememberSites" type="checkbox"> Remember settings for each site</label>
+        <label class="check"><input name="showOverlay" type="checkbox"> Show an on-page indicator for keyboard shortcuts</label>
+        <label class="check"><input name="limiter" type="checkbox"> Distortion protection when boosting</label>
+        <button type="submit">Save</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Saved sites</h2>
+      <table>
+        <thead><tr><th>Site</th><th>Volume</th><th>Bass</th><th>Voice</th><th><span class="sr">Action</span></th></tr></thead>
+        <tbody id="sites"></tbody>
+      </table>
+      <div class="row">
+        <button id="export">Export</button>
+        <button id="import">Import</button>
+        <button id="clear">Delete all</button>
+        <input id="file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keyboard shortcuts</h2>
+      <ul id="shortcuts"></ul>
+      <p class="note">Change them at <code>chrome://extensions/shortcuts</code> (in Edge: <code>edge://extensions/shortcuts</code>).</p>
+    </section>
+  </main>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

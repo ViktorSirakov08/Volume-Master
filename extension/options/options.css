@@ -1,0 +1,17 @@
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 24px; }
+h2 { font-size: 16px; margin-bottom: 12px; }
+section { background: var(--panel); border-radius: 12px; padding: 18px; margin-top: 16px; }
+section button, input[type="number"] { background: var(--bg); }
+form { display: grid; gap: 12px; justify-items: start; }
+label { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; }
+label.check { justify-content: flex-start; }
+input[type="number"] { width: 90px; border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; }
+input[aria-invalid="true"] { border-color: var(--danger); }
+#message { min-height: 1.4em; margin: 8px 0 0; color: var(--accent); }
+#message.error { color: var(--danger); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.note { color: var(--muted); font-size: 13px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

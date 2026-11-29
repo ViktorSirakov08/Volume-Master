@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Sound Booster – up to 600%",
+  "short_name": "Booster",
+  "version": "1.0.0",
+  "description": "Boosts the sound of any tab up to 600%, enhances bass and voice, and remembers settings for each site.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Sound Booster",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["activeTab", "tabCapture", "offscreen", "storage", "scripting"],
+  "optional_permissions": ["tabs"],
+  "commands": {
+    "volume-up": {
+      "suggested_key": { "default": "Alt+Shift+Up" },
+      "description": "Volume up in the current tab"
+    },
+    "volume-down": {
+      "suggested_key": { "default": "Alt+Shift+Down" },
+      "description": "Volume down in the current tab"
+    },
+    "toggle-mute": {
+      "suggested_key": { "default": "Alt+Shift+M" },
+      "description": "Mute / unmute the current tab"
+    }
+  }
+}

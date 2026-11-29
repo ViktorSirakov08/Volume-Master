@@ -1,0 +1,35 @@
+body { width: 340px; padding: 14px 16px 16px; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+h1 { font-size: 15px; flex: 1; }
+h2 { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.ghost { background: none; border-color: transparent; font-size: 17px; padding: 2px 6px; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+fieldset:disabled { opacity: .5; }
+#message { margin: 0 0 10px; padding: 8px 10px; border: 1px solid var(--danger); border-radius: 8px; color: var(--danger); }
+.value { display: flex; justify-content: center; align-items: baseline; font-size: 22px; color: var(--accent); }
+#volume-number {
+  width: 3.2ch; font-size: 46px; font-weight: 700; text-align: right; color: var(--accent);
+  background: none; border: 0; border-bottom: 2px solid transparent; padding: 0; font-variant-numeric: tabular-nums;
+}
+#volume-number:focus { border-bottom-color: var(--accent); outline: none; }
+#volume-number[aria-invalid="true"] { color: var(--danger); border-bottom-color: var(--danger); }
+input[type="range"] { width: 100%; margin: 4px 0 0; }
+.scale { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+.warning { margin: 6px 0 0; font-size: 12px; color: var(--danger); }
+.presets { display: flex; gap: 6px; margin-top: 10px; }
+.presets button { flex: 1; padding: 5px 0; font-size: 12px; }
+.effects { background: var(--panel); border-radius: 10px; padding: 10px 12px; margin-top: 12px; display: grid; gap: 8px; }
+.effects label { display: grid; grid-template-columns: 1fr auto; }
+.effects input[type="range"] { grid-column: 1 / -1; }
+.effects label.check { display: flex; gap: 8px; align-items: center; }
+.actions { display: flex; gap: 8px; margin-top: 12px; }
+.actions button { flex: 1; }
+#mute[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; min-height: 1.4em; }
+.tabs { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px; }
+ul { list-style: none; margin: 0; padding: 0; max-height: 132px; overflow-y: auto; }
+li { display: flex; gap: 6px; align-items: center; margin-bottom: 4px; }
+li .go { flex: 1; min-width: 0; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+li .level { font-size: 12px; color: var(--muted); }
+li.empty { color: var(--muted); font-size: 12px; }
+#grant-tabs { font-size: 12px; margin-top: 4px; }

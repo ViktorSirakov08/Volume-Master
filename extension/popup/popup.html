@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sound Booster</title>
+  <link rel="stylesheet" href="../lib/theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="24" height="24">
+    <h1>Sound Booster</h1>
+    <button id="open-options" class="ghost" title="Settings" aria-label="Settings">⚙</button>
+  </header>
+
+  <p id="message" role="alert" hidden></p>
+
+  <main>
+    <fieldset id="controls" disabled>
+      <section class="volume">
+        <div class="value">
+          <input id="volume-number" type="text" inputmode="numeric" maxlength="4" aria-label="Volume in percent">
+          <span>%</span>
+        </div>
+        <input id="volume" type="range" min="0" max="600" step="1" aria-label="Volume slider">
+        <div class="scale"><span>0%</span><span id="scale-max">600%</span></div>
+        <p id="warning" class="warning" hidden>High boost can damage your hearing and speakers.</p>
+        <div id="presets" class="presets">
+          <button data-volume="50">50%</button>
+          <button data-volume="100">100%</button>
+          <button data-volume="200">200%</button>
+          <button data-volume="300">300%</button>
+          <button data-volume="600">600%</button>
+        </div>
+      </section>
+
+      <section class="effects">
+        <label>Bass <output id="bass-out"></output>
+          <input id="bass" type="range" min="0" max="15" step="1">
+        </label>
+        <label>Voice clarity <output id="voice-out"></output>
+          <input id="voice" type="range" min="0" max="12" step="1">
+        </label>
+        <label class="check"><input id="mono" type="checkbox"> Mono sound</label>
+      </section>
+
+      <div class="actions">
+        <button id="mute" aria-pressed="false">Mute</button>
+        <button id="reset">Reset</button>
+      </div>
+    </fieldset>
+    <p id="status" class="hint"></p>
+  </main>
+
+  <section class="tabs">
+    <h2>Tabs with sound</h2>
+    <ul id="tab-list"></ul>
+    <button id="grant-tabs" class="link" hidden>Show the names of all tabs</button>
+  </section>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

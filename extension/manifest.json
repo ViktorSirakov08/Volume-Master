@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Sound Booster – up to 600%",
-  "short_name": "Booster",
+  "name": "Volume Master – up to 600%",
+  "short_name": "Master",
   "version": "1.0.0",
   "description": "Boosts the sound of any tab up to 600%, enhances bass and voice, and remembers settings for each site.",
   "minimum_chrome_version": "116",
@@ -12,7 +12,7 @@
     "128": "icons/icon128.png"
   },
   "action": {
-    "default_title": "Sound Booster",
+    "default_title": "Volume Master",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

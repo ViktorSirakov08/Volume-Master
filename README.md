@@ -20,10 +20,11 @@ The extension boosts the sound **of a single tab** up to 600% without affecting 
 
 ## Installation
 1. Navigate to 'Releases' and download the latest edition of the extension.
-2. Open `chrome://extensions` (or `edge://extensions`).
-3. Turn on **Developer mode**.
-4. Click **Load unpacked** and choose the `extension` folder.
-5. Pin the icon, open a page with sound and click the icon.
+2. Extract the archive.
+3. Open `chrome://extensions` (or `edge://extensions`).
+4. Turn on **Developer mode**.
+5. Click **Load unpacked** and choose the `extension` folder.
+6. Pin the icon, open a page with sound and click the icon.
 
 ## Structure
 | File | Role |

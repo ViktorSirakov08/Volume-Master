@@ -18,6 +18,10 @@ The extension boosts the sound **of a single tab** up to 600% without affecting 
 - Settings page with export and import of saved sites
 - Light and dark theme
 
+## What are you installing?
+![popup](extension-img.png)
+![settings](extension-settings.png)
+
 ## Installation
 1. Navigate to 'Releases' and download the latest edition of the extension.
 2. Extract the archive.
